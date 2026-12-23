@@ -3,30 +3,146 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Private residences on the Giza plateau">
+<meta name="theme-color" content="#f6f0e5">
+<meta name="description" content="Discover Sabria’s private collection of garden homes, suites and terraces on the Giza plateau.">
 <meta name="robots" content="noindex">
 <title>Sabria — Private residences on the Giza plateau</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sabria — Private residences on the Giza plateau">
+<meta property="og:url" content="https://sabria-giza.vercel.app/">
+<meta property="og:image" content="https://sabria-giza.vercel.app/preview.webp">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
-<link rel="preload" as="image" href="assets/42.webp">
+<link rel="preload" fetchpriority="high" as="image" href="assets/42.webp">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
+<link rel="stylesheet" href="experience.css">
+<script defer src="lenis.min.js"></script>
+<script defer src="experience.js"></script>
 </head>
 <body id="top">
+<svg class="sab-symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="sab-mark" viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="1.5">
+  <path d="M3 42h58M10 47h44M18 52h28M5 42 32 6l27 36M13 42l19-25 19 25M21 42l11-14 11 14"/>
+  <circle cx="46.6" cy="9.5" r="5.1" fill="currentColor" stroke="none"/>
+ </symbol>
+ <symbol id="sab-next" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M3 14h21M15 5l9 9-9 9"/></symbol>
+ <symbol id="sab-star" viewBox="0 0 100 100" stroke="currentColor" stroke-width="1.25" fill="none">
+  <g id="sab-petal"><path d="M50 50Q38 25 50 2Q62 25 50 50Q62 75 50 98Q38 75 50 50M50 50Q25 38 2 50Q25 62 50 50Q75 62 98 50Q75 38 50 50"/></g>
+  <use href="#sab-petal" transform="rotate(45 50 50)"/>
+ </symbol>
+</svg>
 <main>
-<div class="hero">
- <img class="cover resort" src="assets/42.webp" alt="The Sabria pool overlooking the Giza pyramids"><div class="veil"></div>
- <div class="opening cover"><img class="cover" src="assets/43.webp" alt=""><span>◇ SABRIA</span></div>
- <header><a class="brand" href="#top"><i>◈</i> SABRIA<br>GIZA</a><nav><a href="#top">Home</a><a href="#collection">Residences</a><a href="#story">Our story</a><button data-saved>Saved</button></nav><button class="row" data-inquire="Private tour">Private tour <span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></button><button class="menu round" aria-label="Navigation" aria-expanded="false"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path d="M2 8h20M2 16h20"/></svg></button></header>
- <div class="copy"><h1>A QUIETER SIDE<br>OF THE GIZA<br>PLATEAU</h1><p>A private collection of homes<br>among date palms and water.</p></div>
- <a href="#collection" class="word">Sabria</a>
- <div class="metrics"><a href="#collection">36<small>Private homes</small></a><a href="#story">04<small>Garden courts</small></a></div>
- <a href="#collection" class="scroll row">Explore the<br>residences <span class="round">↓</span></a>
+<div class="hero" role="region" aria-roledescription="carousel" aria-label="Sabria in Giza">
+ <div class="sab-view cover">
+  <img class="cover sab-landscape sab-active" src="assets/42.webp" fetchpriority="high" alt="The pool overlooking the Giza pyramids">
+  <img class="cover sab-landscape" src="assets/court.webp" alt="A shaded court among the palms" aria-hidden="true">
+  <img class="cover sab-landscape" src="assets/43.webp" alt="First light on the pyramids" aria-hidden="true">
+ </div>
+ <div class="veil"></div>
+ <div class="sab-opening cover" aria-hidden="true">
+  <img class="cover" src="assets/43.webp" alt="">
+  <div><svg><use href="#sab-mark"/></svg>Sabria</div>
+ </div>
+ <header>
+  <a href="#top" class="brand" aria-label="Sabria home"><svg aria-hidden="true"><use href="#sab-mark"/></svg><span>Sabria<small>Giza</small></span></a>
+  <nav aria-label="Main">
+   <a href="#story">The estate</a><a href="#collection">Residences</a><a href="#gallery">Gallery</a><button data-saved>Saved</button>
+  </nav>
+  <button class="sab-tour row" data-inquire="Private tour">Private tour <span class="round"><svg aria-hidden="true"><use href="#sab-next"/></svg></span></button>
+  <button class="menu round" aria-label="Navigation" aria-expanded="false"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><path d="M2 8h20M2 16h20"/></svg></button>
+ </header>
+ <div class="sab-title">
+  <div class="sab-overline"><b></b> Private residences &nbsp; / &nbsp; Giza, Egypt</div>
+  <h1>Sabria</h1>
+ </div>
+ <div class="sab-base">
+  <div class="sab-caption">
+   <p>At home on the plateau.</p>
+   <a class="sab-link" href="#collection">Explore residences <svg aria-hidden="true"><use href="#sab-next"/></svg></a>
+  </div>
+  <a href="#story" class="sab-down round" aria-label="Scroll through the estate"><svg><use href="#sab-next"/></svg></a>
+  <div class="sab-switch">
+   <span class="sab-index" aria-live="polite">01 <i></i> 03</span>
+   <button class="round" aria-label="Previous view"><svg><use href="#sab-next"/></svg></button>
+   <button class="round" aria-label="Next view"><svg><use href="#sab-next"/></svg></button>
+  </div>
+ </div>
 </div>
-<section class="section" id="collection"><div class="row"><h2>Three ways to stay</h2><small>01 / The collection</small></div><div class="grid"><button class="tile" data-item="0"><figure><img loading="lazy" src="assets/p5.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Palm Suite</h3><p>One bedroom · 98 m²</p></button><button class="tile" data-item="1"><figure><img loading="lazy" src="assets/p4.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>Garden Residence</h3><p>Two bedrooms · 176 m²</p></button><button class="tile" data-item="2"><figure><img loading="lazy" src="assets/p2.webp" alt=""><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></span></figure><h3>The Grand Terrace</h3><p>Three bedrooms · 318 m²</p></button></div></section>
-<section class="section split" id="story"><img src="assets/43.webp" alt="Sunrise at Giza" loading="lazy"><div><small>02 / Our story</small><h2>In the shade of the palms</h2><p>Four courtyards trace a path from the arrival garden to the water. The homes turn inward around them, leaving the long western view open to the pyramids.</p><button class="action" data-inquire="Private tour">Arrange a tour <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></button></div></section>
 
+<section class="sab-story" id="story" aria-labelledby="sab-title">
+ <div class="sab-sticky">
+  <div class="sab-paper">
+   <div class="sab-ornament"><svg aria-hidden="true"><use href="#sab-star"/></svg></div>
+   <div class="sab-eyebrow">01 &nbsp; / &nbsp; The estate</div>
+   <h2 id="sab-title">A garden in <br>the <em>desert.</em></h2>
+   <p>Four courtyards connect 36 private homes. Walk from the shade of the date palms to a terrace looking west across Giza.</p>
+   <a class="sab-link" href="#collection">Choose a residence <svg aria-hidden="true"><use href="#sab-next"/></svg></a>
+  </div>
+  <figure class="sab-portal">
+   <img src="assets/court.webp" alt="Water and sandstone at the center of the estate" class="cover">
+   <figcaption><span class="sab-eyebrow">Sabria &nbsp; / &nbsp; Garden court</span><p>In the shade<br>of the palms.</p></figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="section" id="collection">
+ <div class="sab-eyebrow">02 &nbsp; / &nbsp; The collection</div>
+ <div class="row"><h2>Private <em>residences.</em></h2>
+  <p>Choose a suite, a garden home or a rooftop terrace. Save your favorites for a private visit.</p>
+ </div>
+ <div class="grid">
+  <button class="tile" data-item="0">
+   <figure><img loading="lazy" src="assets/p5.webp" alt="Sunlit bedroom with warm wood paneling"><span class="round"><svg aria-hidden="true"><use href="#sab-next"/></svg></span></figure>
+   <h3>The Palm Suite</h3><p>One bedroom <i></i> 98 m²</p>
+  </button>
+  <button class="tile" data-item="1">
+   <figure><img loading="lazy" src="assets/p4.webp" alt="Limestone kitchen with broad oak cabinets"><span class="round"><svg aria-hidden="true"><use href="#sab-next"/></svg></span></figure>
+   <h3>Garden Residence</h3><p>Two bedrooms <i></i> 176 m²</p>
+  </button>
+  <button class="tile" data-item="2">
+   <figure><img loading="lazy" src="assets/p2.webp" alt="The living room at the Grand Terrace"><span class="round"><svg aria-hidden="true"><use href="#sab-next"/></svg></span></figure>
+   <h3>The Grand Terrace</h3><p>Three bedrooms <i></i> 318 m²</p>
+  </button>
+ </div>
+</section>
+
+<section id="gallery" class="sab-gallery" tabindex="0" aria-label="Interiors gallery" aria-roledescription="carousel">
+ <div class="sab-eyebrow">03 &nbsp; / &nbsp; Gallery</div>
+ <h2>A day <em>inside.</em></h2>
+ <div class="sab-gallery-grid">
+  <div class="sab-frames">
+   <img loading="lazy" decoding="async" class="cover sab-active" src="assets/p4.webp" alt="A limestone kitchen island in the morning light">
+   <img loading="lazy" decoding="async" class="cover" src="assets/p2.webp" alt="A sitting room framed by oak and marble" aria-hidden="true">
+   <img loading="lazy" decoding="async" class="cover" src="assets/p5.webp" alt="Light falling across the linen bed" aria-hidden="true">
+  </div>
+  <div class="sab-notes">
+   <div class="sab-time" aria-hidden="true"><div></div><i></i></div>
+   <div aria-live="polite" aria-atomic="true" class="sab-descriptions">
+    <article><small>08 am &nbsp; / &nbsp; The kitchen</small><h3>Breakfast in the sun</h3><p>A single slab of pale stone anchors the kitchen. Set out coffee and dates at the island as the garden wakes.</p></article>
+    <article hidden><small>02 pm &nbsp; / &nbsp; The lounge</small><h3>Afternoon shade</h3><p>Deep seats face the terrace. From the cool of the living room, watch sunlight travel across the stone.</p></article>
+    <article hidden><small>06 pm &nbsp; / &nbsp; The suite</small><h3>Last light</h3><p>As the light softens, honey-colored oak and folds of white linen take on the warm tones of the horizon.</p></article>
+   </div>
+   <div class="sab-switch">
+    <button class="round" aria-label="Previous interior"><svg><use href="#sab-next"/></svg></button>
+    <button class="round" aria-label="Next interior"><svg><use href="#sab-next"/></svg></button>
+    <span class="sab-index">01 <i></i> 03</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sab-invitation">
+ <img loading="lazy" class="cover" src="assets/43.webp" alt="">
+ <div><svg aria-hidden="true"><use href="#sab-mark"/></svg><h2>Meet us in <em>Giza.</em></h2>
+ <button class="action" data-inquire="Private tour">Plan a private tour <svg aria-hidden="true"><use href="#sab-next"/></svg></button></div>
+</section>
 </main>
-<footer><a href="#top" class="brand">Sabria</a><span>Design concept · Illustrative properties and pricing</span><button data-saved>Saved places ♡</button><a href="#top">Back to top ↑</a></footer>
+<footer>
+ <a href="#top" class="brand">Sabria</a>
+ <span>Design concept · Illustrative properties and pricing</span>
+ <button data-saved>Saved places ♡</button><a href="#top">Back to top ↑</a>
+</footer>
 <dialog aria-label="Property information"><button class="round close" aria-label="Close dialog">✕</button><div id="content"></div></dialog>
 </body>
 </html>
