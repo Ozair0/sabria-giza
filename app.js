@@ -278,7 +278,7 @@ document.addEventListener('click', e=>{
     ['.sab-paper > :not(.sab-ornament)',0],
     ['.sab-gallery > .sab-eyebrow,.sab-gallery > h2',0],
     ['.sab-gallery .sab-frames',0],
-    ['.sab-gallery .sab-notes',.14],
+    ['.sab-gallery .sab-descriptions',.14],
     ['.sab-invitation div > svg,.sab-invitation h2',0],
   ];
   parts.forEach(([selector,delay])=>{
